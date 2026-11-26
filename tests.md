@@ -27,4 +27,4 @@ These checks do not require Gemini:
 - Dependency consistency: PASS (`pip check` reported no broken requirements).
 - Streamlit startup: PASS (local health endpoint returned `ok`).
 - Secret-pattern scan: PASS (no API key or token patterns found in project files).
-- Git status / remote publication checks: PENDING
+- Git status / remote publication checks: PASS (clean worktree; public repository on `main`; remote commit matched the local commit).
