@@ -1,0 +1,21 @@
+item,category,quantity,daily_sales,supplier,reorder_level,unit_price
+Blueberry Jam,Pantry,4,1.2,Orchard Lane Supply,8,5.49
+Oat Milk,Beverages,18,3.5,Meadowbrook Foods,12,3.29
+Wholegrain Bread,Bakery,7,5.0,Golden Crust Wholesale,10,3.79
+Arabica Coffee,Beverages,22,2.1,Northstar Roasters,10,11.99
+Green Tea,Beverages,9,1.4,Willow Leaf Traders,8,6.49
+Pasta Shells,Pantry,35,4.0,Harvest Table Co,14,2.19
+Tomato Soup,Canned Goods,6,2.5,Red Kettle Distributors,10,2.89
+Almond Butter,Pantry,11,0.8,Nut Grove Partners,7,8.99
+Free Range Eggs,Refrigerated,13,6.0,Sunny Field Farms,12,5.29
+Cheddar Cheese,Refrigerated,5,2.0,Valley Creamery,8,6.79
+Dark Chocolate,Sweets,28,3.2,Cocoa Corner Supply,12,4.49
+Sea Salt Crackers,Snacks,16,2.7,Harbor Snack Company,9,3.59
+Orange Juice,Beverages,8,3.8,Citrus Grove Distributors,10,4.19
+Lentils,Pantry,42,1.6,Harvest Table Co,15,2.49
+Honey Oat Cereal,Breakfast,10,2.2,Sunrise Grain House,9,5.99
+Vanilla Yogurt,Refrigerated,3,4.5,Valley Creamery,8,1.49
+Olive Oil,Pantry,14,0.9,Olive Branch Merchants,8,12.49
+Apple Chips,Snacks,19,1.8,Orchard Lane Supply,10,3.99
+Sparkling Water,Beverages,31,7.0,Clear Spring Bottlers,20,1.29
+Rice Cakes,Snacks,12,1.1,Willow Leaf Traders,8,2.79
